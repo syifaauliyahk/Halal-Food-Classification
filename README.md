@@ -105,7 +105,3 @@ Pastikan Anda sudah menginstall Python dan library yang dibutuhkan.
 
 ---
 
-## 👤 Identitas Mahasiswa
-
-**Syifa Auliyah Kusumawardani** (11230910000114)
-
